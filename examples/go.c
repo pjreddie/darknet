@@ -3,6 +3,9 @@
 #include <assert.h>
 #include <math.h>
 #include <unistd.h>
+#ifndef _WIN32
+#include <sys/select.h>
+#endif
 
 int inverted = 1;
 int noi = 1;
